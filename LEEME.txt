@@ -1,0 +1,14 @@
+SERRIMAT — Versión A actualizada
+
+Abre index.html para ver Inicio. La web tiene cinco apartados: Inicio, Empresa, Productos, Aplicaciones y Contacto. Se ha eliminado Pedidos como página independiente; los pedidos y presupuestos se solicitan desde el formulario de Contacto.
+
+Correo: serrimat3R@gmail.com
+Instagram: @serrimat3R
+
+Productos: viruta de madera, serrín y pellets.
+Aplicaciones: ocho sectores, cada uno con una fotografía relacionada.
+Los logos proporcionados están en la carpeta assets/.
+
+IMPORTANTE SOBRE LAS FOTOGRAFÍAS:
+Las imágenes se han seleccionado mediante búsquedas web y se cargan desde sus sitios de origen. Antes de publicar comercialmente, revisa las condiciones de uso y licencia de cada fotografía en su página original. Que una imagen aparezca en Google no significa que sea libre de uso. Algunas imágenes de sectores son ilustrativas y no demuestran que el producto SERRIMAT sea adecuado para ese uso concreto. La idoneidad depende de la composición y características reales de cada lote.
+El formulario prepara un correo dirigido a serrimat3R@gmail.com; no almacena ni envía datos automáticamente.
